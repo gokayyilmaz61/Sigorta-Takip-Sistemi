@@ -1,0 +1,314 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ui version="4.0">
+  <class>PolicyDialog</class>
+  <widget class="QDialog" name="PolicyDialog">
+    <property name="geometry">
+      <rect>
+        <x>0</x>
+        <y>0</y>
+        <width>610</width>
+        <height>434</height>
+      </rect>
+    </property>
+    <property name="windowTitle">
+      <string>Yeni Poliçe</string>
+    </property>
+    <property name="styleSheet">
+      <string notr="true">QWidget {color:#e8f1ed; font-family:"Segoe UI","DejaVu Sans"; font-size:13px;}
+QMainWindow, QWidget#centralwidget, QStackedWidget {background-color:#0a1310;}
+QDialog, QMessageBox {background:#12211c;}
+QFrame[frameShape="0"] {border:none;}
+.QFrame {background:#12211c;border:1px solid #1d3329;}
+QFrame#sideBar {background:#0e1b17;border:none;}
+QPushButton {background:#22e59a; color:#04150e; border:1px solid transparent; padding:7px 11px; font-weight:bold; border-radius:3px;}
+QPushButton:hover {border-color:#5db78a;}
+QPushButton:pressed {border-color:white;}
+QPushButton:focus, QLineEdit:focus, QComboBox:focus, QPlainTextEdit:focus {border-color:#22e59a;}
+QFrame#sideBar QPushButton {text-align:left; padding:10px 12px; background:transparent;color:#95b0a3;font-size:14px;font-weight:normal;}
+QFrame#sideBar QPushButton:hover {background:#1b3329;}
+QFrame#sideBar QPushButton:checked {background:#22e59a;color:#04150e;font-weight:bold;}
+QFrame#scopeBar QPushButton {background:#1b3329;color:#aec4ba;font-size:12px;padding:7px;}
+QFrame#scopeBar QPushButton:checked {background:#22e59a;color:#04150e;}
+QLineEdit,QPlainTextEdit,QComboBox,QComboBox QAbstractItemView {color:#e8f1ed;background:#0d1914;border:1px solid #244235;selection-background-color:#2f7d63;selection-color:white;padding:5px;}
+QComboBox::drop-down {width:20px;}
+QTableWidget {background:#12211c;border:1px solid #264536;selection-background-color:#204a38;selection-color:#fff;outline:0;}
+QTableWidget::item {padding:0px 3px;}
+QHeaderView, QTableCornerButton::section {background:#0f1f1a;}
+QHeaderView::section {background:#0f1f1a;color:#96b3a5;padding:8px 2px;font-weight:bold;border:none;}
+QScrollBar:vertical {background:#12211c;width:10px;}
+QScrollBar:horizontal {background:#12211c;height:10px;}
+QScrollBar::handle {background:#325c49;min-height:18px;min-width:18px;border-radius:4px;}
+QScrollBar::add-line, QScrollBar::sub-line {width:0;height:0;}
+QToolTip {background:#1b3329;color:white;border:1px solid #2f7d63;}
+</string>
+    </property>
+    <layout class="QVBoxLayout" name="layout244">
+      <property name="spacing">
+        <number>11</number>
+      </property>
+      <property name="leftMargin">
+        <number>22</number>
+      </property>
+      <property name="topMargin">
+        <number>19</number>
+      </property>
+      <property name="rightMargin">
+        <number>22</number>
+      </property>
+      <property name="bottomMargin">
+        <number>18</number>
+      </property>
+      <item>
+        <layout class="QGridLayout" name="fields" columnstretch="0,1">
+          <property name="horizontalSpacing">
+            <number>18</number>
+          </property>
+          <property name="verticalSpacing">
+            <number>9</number>
+          </property>
+          <item row="0" column="0">
+            <widget class="QLabel" name="Label245">
+              <property name="text">
+                <string>Poliçe No *</string>
+              </property>
+              <property name="styleSheet">
+                <string notr="true">color:#9ab6a8;</string>
+              </property>
+              <property name="textFormat">
+                <enum>Qt::PlainText</enum>
+              </property>
+            </widget>
+          </item>
+          <item row="0" column="1">
+            <widget class="QLineEdit" name="field_no_var">
+              <property name="minimumSize">
+                <size>
+                  <width>165</width>
+                  <height>31</height>
+                </size>
+              </property>
+            </widget>
+          </item>
+          <item row="1" column="0">
+            <widget class="QLabel" name="Label246">
+              <property name="text">
+                <string>Müşteri *</string>
+              </property>
+              <property name="styleSheet">
+                <string notr="true">color:#9ab6a8;</string>
+              </property>
+              <property name="textFormat">
+                <enum>Qt::PlainText</enum>
+              </property>
+            </widget>
+          </item>
+          <item row="1" column="1">
+            <widget class="QComboBox" name="field_client_var">
+              <property name="minimumSize">
+                <size>
+                  <width>165</width>
+                  <height>31</height>
+                </size>
+              </property>
+            </widget>
+          </item>
+          <item row="2" column="0">
+            <widget class="QLabel" name="Label247">
+              <property name="text">
+                <string>Sigorta Şirketi</string>
+              </property>
+              <property name="styleSheet">
+                <string notr="true">color:#9ab6a8;</string>
+              </property>
+              <property name="textFormat">
+                <enum>Qt::PlainText</enum>
+              </property>
+            </widget>
+          </item>
+          <item row="2" column="1">
+            <widget class="QComboBox" name="field_company_var">
+              <property name="minimumSize">
+                <size>
+                  <width>165</width>
+                  <height>31</height>
+                </size>
+              </property>
+            </widget>
+          </item>
+          <item row="3" column="0">
+            <widget class="QLabel" name="Label248">
+              <property name="text">
+                <string>Sigorta Türü *</string>
+              </property>
+              <property name="styleSheet">
+                <string notr="true">color:#9ab6a8;</string>
+              </property>
+              <property name="textFormat">
+                <enum>Qt::PlainText</enum>
+              </property>
+            </widget>
+          </item>
+          <item row="3" column="1">
+            <widget class="QComboBox" name="field_type_var">
+              <property name="minimumSize">
+                <size>
+                  <width>165</width>
+                  <height>31</height>
+                </size>
+              </property>
+              <property name="editable">
+                <bool>true</bool>
+              </property>
+            </widget>
+          </item>
+          <item row="4" column="0">
+            <widget class="QLabel" name="Label249">
+              <property name="text">
+                <string>Prim (₺) *</string>
+              </property>
+              <property name="styleSheet">
+                <string notr="true">color:#9ab6a8;</string>
+              </property>
+              <property name="textFormat">
+                <enum>Qt::PlainText</enum>
+              </property>
+            </widget>
+          </item>
+          <item row="4" column="1">
+            <widget class="QLineEdit" name="field_premium_var">
+              <property name="minimumSize">
+                <size>
+                  <width>165</width>
+                  <height>31</height>
+                </size>
+              </property>
+            </widget>
+          </item>
+          <item row="5" column="0">
+            <widget class="QLabel" name="Label250">
+              <property name="text">
+                <string>Komisyon Oranı (%)</string>
+              </property>
+              <property name="styleSheet">
+                <string notr="true">color:#9ab6a8;</string>
+              </property>
+              <property name="textFormat">
+                <enum>Qt::PlainText</enum>
+              </property>
+            </widget>
+          </item>
+          <item row="5" column="1">
+            <widget class="QLineEdit" name="field_rate_var">
+              <property name="minimumSize">
+                <size>
+                  <width>165</width>
+                  <height>31</height>
+                </size>
+              </property>
+            </widget>
+          </item>
+          <item row="6" column="0">
+            <widget class="QLabel" name="Label251">
+              <property name="text">
+                <string>Başlangıç *</string>
+              </property>
+              <property name="styleSheet">
+                <string notr="true">color:#9ab6a8;</string>
+              </property>
+              <property name="textFormat">
+                <enum>Qt::PlainText</enum>
+              </property>
+            </widget>
+          </item>
+          <item row="6" column="1">
+            <widget class="QLineEdit" name="field_start_var">
+              <property name="minimumSize">
+                <size>
+                  <width>165</width>
+                  <height>31</height>
+                </size>
+              </property>
+            </widget>
+          </item>
+          <item row="7" column="0">
+            <widget class="QLabel" name="Label252">
+              <property name="text">
+                <string>Bitiş *</string>
+              </property>
+              <property name="styleSheet">
+                <string notr="true">color:#9ab6a8;</string>
+              </property>
+              <property name="textFormat">
+                <enum>Qt::PlainText</enum>
+              </property>
+            </widget>
+          </item>
+          <item row="7" column="1">
+            <widget class="QLineEdit" name="field_end_var">
+              <property name="minimumSize">
+                <size>
+                  <width>165</width>
+                  <height>31</height>
+                </size>
+              </property>
+            </widget>
+          </item>
+        </layout>
+      </item>
+      <item>
+        <layout class="QHBoxLayout" name="layout253">
+          <property name="spacing">
+            <number>8</number>
+          </property>
+          <property name="leftMargin">
+            <number>0</number>
+          </property>
+          <property name="topMargin">
+            <number>0</number>
+          </property>
+          <property name="rightMargin">
+            <number>0</number>
+          </property>
+          <property name="bottomMargin">
+            <number>0</number>
+          </property>
+          <item>
+            <spacer name="space254">
+              <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+              </property>
+              <property name="sizeHint">
+                <size>
+                  <width>1</width>
+                  <height>1</height>
+                </size>
+              </property>
+            </spacer>
+          </item>
+          <item>
+            <widget class="QPushButton" name="cancelButton">
+              <property name="text">
+                <string>İptal</string>
+              </property>
+              <property name="styleSheet">
+                <string notr="true">background:#1b3329;color:#e8f1ed;</string>
+              </property>
+            </widget>
+          </item>
+          <item>
+            <widget class="QPushButton" name="saveButton">
+              <property name="text">
+                <string>Kaydet</string>
+              </property>
+              <property name="default">
+                <bool>true</bool>
+              </property>
+            </widget>
+          </item>
+        </layout>
+      </item>
+    </layout>
+  </widget>
+  <resources />
+  <connections />
+</ui>
